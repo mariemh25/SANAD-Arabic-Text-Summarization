@@ -1,0 +1,67 @@
+{
+  "project": "Arabic Text Summarisation",
+  "project_number": 1,
+  "dataset": {
+    "name": "XL-Sum",
+    "repository": "csebuetnlp/xlsum",
+    "configuration": "arabic",
+    "source": "BBC news articles and summaries",
+    "url": "https://huggingface.co/datasets/csebuetnlp/xlsum",
+    "revision": "014d1559dcde03c72beff7d2e617f9792a54fd39",
+    "license_note": "Consult the original dataset repository and source-data terms before redistribution.",
+    "columns": [
+      "id",
+      "url",
+      "title",
+      "summary",
+      "text"
+    ],
+    "official_splits": {
+      "train": 37519,
+      "validation": 4689,
+      "test": 4689
+    }
+  },
+  "experimental_samples": {
+    "original_training_sample": 1000,
+    "expanded_training_sample": 3000,
+    "expanded_usable_examples": 2999,
+    "expanded_skipped_examples": 1,
+    "validation": 100,
+    "test": 500,
+    "seed": 42,
+    "nested_training_samples": true
+  },
+  "preprocessing": {
+    "maximum_article_tokens": 1024,
+    "maximum_training_summary_tokens": 256,
+    "maximum_generated_tokens": 96,
+    "prompt_loss_mask": -100,
+    "target_eos_included": true
+  },
+  "leakage_checks": {
+    "train_validation_id_overlap": false,
+    "train_test_id_overlap": false,
+    "validation_test_id_overlap": false,
+    "normalized_exact_content_overlap": false,
+    "identical_test_ids_across_systems": true,
+    "limitations": [
+      "Near duplicates are not excluded by exact hashes.",
+      "Base-model pretraining contamination is unknown."
+    ]
+  },
+  "model": {
+    "name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "architecture": "Decoder-only causal LM",
+    "adaptation": "Response-only LoRA supervised fine-tuning",
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "training_epochs": 2
+  }
+}

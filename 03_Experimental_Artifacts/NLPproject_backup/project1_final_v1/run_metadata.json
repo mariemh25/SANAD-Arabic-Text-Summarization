@@ -1,0 +1,29 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "dataset_revision": "014d1559dcde03c72beff7d2e617f9792a54fd39",
+  "params": 1543714304,
+  "quantisation": "none, FP16",
+  "seed": 42,
+  "gpu": "Tesla T4",
+  "gpu_bytes": 15637086208,
+  "peak_allocated_bytes": 4238289920,
+  "python": "3.13.16",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "datasets": "4.4.1",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13",
+    "huggingface_hub": "0.36.0"
+  },
+  "stops": [
+    151645,
+    151643
+  ],
+  "bert_score_hash": "bert-base-multilingual-cased_L9_no-idf_version=0.3.12(hug_trans=4.57.1)",
+  "training": "see training_log.json for new runs; original 1k run reported 21.8 min on T4 and best eval_loss 1.497761",
+  "adapter_sha256": "4b97ee68e3c6ea3a11359862468d6ad160f7e3fdb221379f8209b7a853ff8675"
+}

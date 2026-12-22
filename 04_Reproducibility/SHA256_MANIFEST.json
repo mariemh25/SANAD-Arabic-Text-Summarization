@@ -1,0 +1,218 @@
+{
+  "01_Notebook/Arabic_Summarization_Final.ipynb": {
+    "bytes": 940217,
+    "sha256": "dbfb09a80905656e4fe28e4cc21b209a96446d73bb67921ab967fe02fbe8a15b"
+  },
+  "01_Notebook/Colab_Link.txt": {
+    "bytes": 86,
+    "sha256": "0b69beb49eabf695f06d719393b92d3df2702e7ee1bcb2ec36f2904d7f025b9d"
+  },
+  "02_Report/Arabic_Summarisation_Final_Report.docx": {
+    "bytes": 105624,
+    "sha256": "647bcd97a8afd093b6d3969cd61441da9f5a0f2376a4ab3fc35137dea76b08a1"
+  },
+  "02_Report/Arabic_Summarisation_Final_Report.pdf": {
+    "bytes": 340565,
+    "sha256": "979f2736ee74b86c54511679f94b430ba65120abed75649c674305f90f709042"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/Human_Evaluation_Reviewer_A_done.xlsx": {
+    "bytes": 64594,
+    "sha256": "be58e0c28dd86f08f0663b1f574fb71f12bbbbc949314739c18d97399b5e30d4"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/Human_Evaluation_Reviewer_B_done.xlsx": {
+    "bytes": 72322,
+    "sha256": "2c0f5b86f5398c77a6e01c376cc3a3ae9549bd4ff4c87f92d674cbf185623c29"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/best_adapter/README.md": {
+    "bytes": 5384,
+    "sha256": "d7251f1223fc8a4dda32e75b7749530ca2561c020371ba1dd3dfd7906c53586c"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/best_adapter/adapter_config.json": {
+    "bytes": 949,
+    "sha256": "3b1c461db05eb996c9ce203955112e0f1ba9a7e02816350eca443d444e394865"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/best_adapter/adapter_model.safetensors": {
+    "bytes": 4372840,
+    "sha256": "4b97ee68e3c6ea3a11359862468d6ad160f7e3fdb221379f8209b7a853ff8675"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/Final_Human_Reviewer_A_completed.xlsx": {
+    "bytes": 112682,
+    "sha256": "adbfb24a6beebbf9f40893f9c0543bf8fe36378584e00b5fcb3766acfad2ade8"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/Final_Human_Reviewer_B_completed.xlsx": {
+    "bytes": 109417,
+    "sha256": "dc7b5ec4941fa0fc87dd9988ef9b12099bd34b1de0c3db6ac2d2fff29645f8bb"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/best_adapter/README.md": {
+    "bytes": 5384,
+    "sha256": "18008902d988bb692dcfcef551e52a83d4eab389b83119b2375540a1e9ad281f"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/best_adapter/adapter_config.json": {
+    "bytes": 1217,
+    "sha256": "973f14dfe1f2882948bae04a6577718d06fce8b7c2e6764fa9bdf2c196cc26fb"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/best_adapter/adapter_model.safetensors": {
+    "bytes": 4372840,
+    "sha256": "e27c442eac1a04e11a43cb33aae22ec737cbbaca2f957d9b0732ec2802e7c3a7"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/final_four_system_comparison.csv": {
+    "bytes": 652,
+    "sha256": "e5bd92390eab5ee49860fae24f0739cd1cac5b141829d2ca21d4a61f20e64f04"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/final_human_evaluation_summary.csv": {
+    "bytes": 182,
+    "sha256": "66bb63153d369d47d7c2bfe342a104373af80b92e47dc1ae010d668569bfd05a"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/final_human_paired_comparison.csv": {
+    "bytes": 412,
+    "sha256": "d35894319f5752a4bb4204dfc01a8190f436d6d1d6025c352e735a5c54a254cd"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/final_human_reviewer_agreement.csv": {
+    "bytes": 265,
+    "sha256": "492f9d3d3446e850f656e6a7018ee50b2d7dd4e2404c0ea39b8c66f31af657dd"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/final_three_model_comparison.csv": {
+    "bytes": 347,
+    "sha256": "8698c3951051c21aaa0787aa1b02510cc018806cd95a597f7c5ee4f9cd33601d"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/human_comparison_full.csv": {
+    "bytes": 440,
+    "sha256": "dac4c24426f0dcfc29d51f8b843c17dc6a9f367839937cc278f9c00e731b1388"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/human_comparison_sensitivity.csv": {
+    "bytes": 468,
+    "sha256": "25b15bd8131cc8ce1832fd6f86c5c38fea09713a8011265bcf74cdb91fe2cf75"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/human_eval_private_key.json": {
+    "bytes": 38,
+    "sha256": "526ab79eaf72e0938328d951fbe07bcfba87e0d2afedd2590ef5f06f3316d6ba"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/paired_bootstrap_results.csv": {
+    "bytes": 385,
+    "sha256": "16d11a200e1d655903293b4591ff116345f5696bba8c4e2b8248c712a4923a1b"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/test_3k_predictions.json": {
+    "bytes": 317926,
+    "sha256": "d06307d96583a038038a099777ca703a54ba78811e4d3d7479064384653e3b9c"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/test_3k_predictions_and_scores.csv": {
+    "bytes": 323186,
+    "sha256": "a4bdceb5666167c822cefdd3309ee56397fe2670b31ffc7860d10b0d5b926415"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/test_3k_results.csv": {
+    "bytes": 225,
+    "sha256": "f175bd3b01c9b94077eddd0981a2adcdf36e118fa7b8901861b4fa09179ed382"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/training_log.json": {
+    "bytes": 12270,
+    "sha256": "e6ac0e32673e35c0bc1aa8d4f36784ec082dcbdcb2c4c6cf6f039ea882719b5a"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/training_loss_3k.png": {
+    "bytes": 132493,
+    "sha256": "a23a9361c295cb72a3f6d79d02711bda4fb8a922f6ba6808e233ee08911f5c84"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/experiment_3k/validation_loss_3k.png": {
+    "bytes": 79770,
+    "sha256": "508827f9d68b4b760a623441114601432e43474c550ad296e7e00d4284c46069"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/human_evaluation_agreement.csv": {
+    "bytes": 230,
+    "sha256": "6f0f1901d28005dabaa2b4adcc12ddfe626e99fadb3dfc4cbee1610bdcf4e379"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/human_evaluation_disagreements.csv": {
+    "bytes": 1450,
+    "sha256": "068ce24f2bed08398f041b5ce2e426bbaf49511ad4dea5770f446841b8a21cad"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/human_evaluation_provenance.csv": {
+    "bytes": 2479,
+    "sha256": "1eec761db536a31575d66c8ea4d46bf83402e3d839d55e8286d41156035159b4"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/human_evaluation_results.csv": {
+    "bytes": 270,
+    "sha256": "3ecc9d4faf290084a45b7e191724699b42fd2994b318e112aee7edb60a30a400"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/run_metadata.json": {
+    "bytes": 936,
+    "sha256": "79342c3fbfb9a81e87d230747bccc4025c0171b1ebe9f93c96a2c32c847f6abe"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/test_ids.json": {
+    "bytes": 15815,
+    "sha256": "c96764d56e178675f9fdbbc214d6cced6dc84aa8ff1fd7451f2ba6d438790836"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/test_lead_913297a79cf9d213.json": {
+    "bytes": 358757,
+    "sha256": "0d2841cf0870a687a8b333c0d1439ff43f513144816395ee1141a17ca5a2ab6c"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/test_lora_913297a79cf9d213.json": {
+    "bytes": 320443,
+    "sha256": "e9637347979f740e0c69a42ff1a0b9612cf77dc28150a7ac4a11975cf415208f"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/test_paraphrase_913297a79cf9d213.json": {
+    "bytes": 325397,
+    "sha256": "d1162d8ca01388fb277b508db095e9520237dbe7405df332d94e69c18236ff72"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/test_predictions_and_scores.csv": {
+    "bytes": 1463589,
+    "sha256": "f007abf938439b302d0be9ba652ecf8c0241b58873713d21fcaf595672d4ae7a"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/test_results.csv": {
+    "bytes": 680,
+    "sha256": "7140fa184f9b63f8fcbcad08edd80d8f83205b7a1888cfc53ddb6c02d5f403af"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/test_zero_913297a79cf9d213.json": {
+    "bytes": 441680,
+    "sha256": "dd62bca46556b5b196b2b89003672de101ba91f73a034e17207a1b4041666105"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/training_loss_curve.png": {
+    "bytes": 152649,
+    "sha256": "4a70b3125999ec7de28516b2f8bfa279d0df73781ed51254acd098816740db44"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/training_loss_history.csv": {
+    "bytes": 576,
+    "sha256": "f2dac19bb2210aed933f0cab25f2b625a39349840c505b18ebee55cc9f12ae87"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/validation_lead_913297a79cf9d213.json": {
+    "bytes": 73826,
+    "sha256": "ae14704910cad4d56863da442e6f8f3a687152998ad64acc092c81382ef2059d"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/validation_lora_913297a79cf9d213.json": {
+    "bytes": 65244,
+    "sha256": "4f27e267b39ac56fb9d2b5fc706cb289560eead3302d1e941c793e8d6cf21146"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/validation_loss_curve.png": {
+    "bytes": 134335,
+    "sha256": "ac9857bf83c52d8a484746df00c17e409f34e1d479f477547f4a221055a7d5ea"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/validation_loss_history.csv": {
+    "bytes": 75,
+    "sha256": "efddbaf9feba7b4059792e505b6ff729d13cd4042625af7b56336810d92db749"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/project1_final_v1/validation_zero_913297a79cf9d213.json": {
+    "bytes": 89173,
+    "sha256": "0c0a723499fa695a2c1c7ad9f97682f09f1d02d0b733d22384bcc39ec8c577a2"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/qwen_arabic_lora_1k/checkpoint-500/trainer_state.json": {
+    "bytes": 4469,
+    "sha256": "fc4023839c9dd2763a1eff571eb1c93e931ac0d35fdcbbe6ab1a495546593df6"
+  },
+  "03_Experimental_Artifacts/NLPproject_backup/qwen_arabic_lora_1k/checkpoint-500/training_args.bin": {
+    "bytes": 5905,
+    "sha256": "2ade3043f68807f5c972bd808932b72b306590edfd9ac0bcdc306090af759e23"
+  },
+  "04_Reproducibility/DATASET_CARD.json": {
+    "bytes": 1896,
+    "sha256": "4eb792c7e8094e62745176a485e030f582774da9249b0a1502df4ac9b692a4c2"
+  },
+  "04_Reproducibility/environment.json": {
+    "bytes": 658,
+    "sha256": "ff63084d2500b2f870153f09feb826a2bb3ad63c9747cf8ce1ab7deec23baf90"
+  },
+  "04_Reproducibility/requirements.txt": {
+    "bytes": 365,
+    "sha256": "93903a0b251389b334c34b1f7693c6d1eedd68a19d7f85dd2f823610884c6a67"
+  },
+  "README.md": {
+    "bytes": 3299,
+    "sha256": "4f5c7b2bb248cddf7f41b6af161436ef3393f71e5efc15b7527a071729e482ec"
+  }
+}

@@ -1,0 +1,22 @@
+# Historically recorded package versions
+# Install PyTorch separately for the target CPU/CUDA runtime.
+
+transformers==4.57.1
+datasets==4.4.1
+peft==0.17.1
+accelerate==1.10.1
+huggingface_hub==0.36.0
+rouge-score==0.1.2
+bert-score==0.3.13
+
+# Additional notebook dependencies
+safetensors
+sentencepiece
+numpy
+pandas
+scipy
+scikit-learn
+openpyxl
+matplotlib
+ipywidgets
+tqdm

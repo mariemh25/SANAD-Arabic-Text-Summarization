@@ -1,0 +1,61 @@
+item,article_id,test_article_matched,matching_systems
+1,130924_iran_un_talks,True,zero
+2,140602_iraq_fallujah_hospital,True,zero
+3,140212_nigeria_borno_killing,True,lora
+4,150301_south_sudan_children_soldiers,True,lora
+5,150119_iraq_terror_tv_program,True,zero
+6,world-56926454,True,lora
+7,130722_japan_elections_pm,True,lora
+8,science-and-tech-39478958,True,lora
+9,140209_swiss_immigration_vote,True,zero
+10,middleeast-47432922,True,lora
+11,131213_mandela_respect_rush,True,lora
+12,120327_israel_us,True,"lora, paraphrase"
+13,world-55882748,True,lora
+14,130722_japan_elections_pm,True,zero
+15,middleeast-50985994,True,lora
+16,140628_iraq_tikrit_isis_rebels_retreat,True,zero
+17,world-49840522,True,zero
+18,140212_nigeria_borno_killing,True,zero
+19,sports-42677907,True,lora
+20,090918_om_gaza_report_usa_tc2,True,zero
+21,150119_iraq_terror_tv_program,True,lora
+22,middleeast-41762542,True,zero
+23,090918_om_gaza_report_usa_tc2,True,lora
+24,150812_japan_us_helicopter_crashed,True,lora
+25,150508_egypt_sinai_attack,True,zero
+26,140608_syria_un_envoy_state,True,"lora, paraphrase"
+27,150301_south_sudan_children_soldiers,True,zero
+28,middleeast-47432922,True,zero
+29,middleeast-40639450,True,zero
+30,130924_iran_un_talks,True,"lora, paraphrase"
+31,140608_syria_un_envoy_state,True,zero
+32,131213_mandela_respect_rush,True,zero
+33,world-56926454,True,zero
+34,150508_egypt_sinai_attack,True,lora
+35,141123_putin_russia_sanctions,True,zero
+36,world-55454915,True,"lora, lora_3k, paraphrase"
+37,inthepress-54349469,True,lora
+38,141123_putin_russia_sanctions,True,"lora, lora_3k"
+39,140627_sudan_maryam_not_bitter,True,lora
+40,140711_egyptian_statue_sekhemka_sold,True,zero
+41,140826_syria_rebels_seize_quneitra,True,lora
+42,world-55882748,True,zero
+43,middleeast-43357480,True,zero
+44,world-55454915,True,zero
+45,140628_iraq_tikrit_isis_rebels_retreat,True,lora
+46,middleeast-40639450,True,"lora, paraphrase"
+47,140602_iraq_fallujah_hospital,True,lora
+48,inthepress-54349469,True,zero
+49,middleeast-41762542,True,lora
+50,sports-42677907,True,zero
+51,middleeast-50985994,True,zero
+52,science-and-tech-39478958,True,zero
+53,140711_egyptian_statue_sekhemka_sold,True,"lora, paraphrase"
+54,120327_israel_us,True,zero
+55,140627_sudan_maryam_not_bitter,True,zero
+56,140209_swiss_immigration_vote,True,"lora, paraphrase"
+57,140826_syria_rebels_seize_quneitra,True,zero
+58,150812_japan_us_helicopter_crashed,True,zero
+59,middleeast-43357480,True,"lora, paraphrase"
+60,world-49840522,True,lora

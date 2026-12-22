@@ -1,0 +1,25 @@
+{
+  "historical_environment": {
+    "gpu": "Tesla T4",
+    "gpu_capacity_bytes": 15637086208,
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "datasets": "4.4.1",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "huggingface_hub": "0.36.0",
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13"
+  },
+  "verified_saved_results_environment": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cpu",
+    "cuda_available": false
+  },
+  "seed": 42,
+  "notes": [
+    "Current and historical environments are distinct.",
+    "A GPU is not required for saved-results mode.",
+    "The requirements file is not a complete environment lockfile."
+  ]
+}

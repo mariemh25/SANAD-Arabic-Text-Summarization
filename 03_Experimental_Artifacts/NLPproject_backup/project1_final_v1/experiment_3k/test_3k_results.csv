@@ -1,0 +1,2 @@
+system,rouge1,rouge2,rougeL,BERTScore_F1,words,empty,non_arabic,copy,repetitive,malformed,any_error,articles
+lora_3k,22.01996885918641,7.936471739834199,18.44799113001319,0.7402888379096985,22.052,0.0,0.0,0.2,0.2,0.0,0.4,500
