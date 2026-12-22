@@ -5,13 +5,6 @@ An Arabic abstractive text summarization system using
 Qwen2.5-1.5B-Instruct and LoRA fine-tuning, with an 
 interactive Gradio interface.
 
-## Academic Information
-
-- **University:** Helwan National University
-- **Faculty:** Computer Science and Information Technology
-- **Course:** Natural Language Processing
-- **Academic Year:** 2026/2027
-
 ## Project Overview
 
 SANAD generates concise Arabic news summaries using a 
@@ -77,12 +70,11 @@ All systems were evaluated using the same 500 test articles.
 
 ## Repository Structure
 
-- `notebooks/` — Research and GUI notebooks
-- `models/` — Trained LoRA adapters
-- `results/` — Evaluation results and training curves
-- `reproducibility/` — Experimental metadata
-- `app.py` — Interactive Gradio application
-- `requirements.txt` — Required dependencies
+- `01_Notebook/` — Main research notebook, GUI and Colab links.
+- `02_Report/` — Final project report and documentation.
+- `03_Experimental_Artifacts/` — Trained LoRA adapters, evaluation results and experimental artifacts.
+- `04_Reproducibility/` — Dataset card, environment configuration, dependencies and integrity manifest.
+- `README.md` — Project overview and execution instructions.
 
 ## Key Findings
 
